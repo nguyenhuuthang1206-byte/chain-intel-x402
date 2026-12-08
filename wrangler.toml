@@ -1,0 +1,11 @@
+name = "chain-intel-x402"
+main = "src/index.js"
+compatibility_date = "2026-12-01"
+compatibility_flags = ["nodejs_compat"]
+
+[vars]
+PAY_TO_EVM = "0xF09230db86A38e6fA8bB47e4736E6370Cfd0e064"
+NETWORK = "eip155:8453"
+PAY_TO_SOL = "9vukPnZVjyGdqxM3779QQh4AcGhC99oPsLhfg77gJW2Q"
+NETWORK_SOL = "solana:5eykt4UsFv8P8NJdTREpY1vzqKqZKvdp"
+FACILITATOR_URL = "https://facilitator.payai.network"

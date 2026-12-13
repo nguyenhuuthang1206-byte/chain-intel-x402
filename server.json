@@ -2,7 +2,7 @@
   "$schema": "https://static.modelcontextprotocol.io/schemas/2025-12-11/server.schema.json",
   "name": "io.github.nguyenhuuthang1206-byte/chain-intel-x402",
   "title": "ChainIntel x402 — Solana Token Safety & Multi-Chain DEX MCP",
-  "description": "Pay-per-call on-chain intelligence MCP tools (Solana RugCheck safety, multi-chain DEX pulse, DeFiLlama chain TVL, EVM address & gas) settled in USDC on Base & Solana.",
+  "description": "Solana token safety (RugCheck), multi-chain DEX pulse, DeFiLlama TVL & EVM info via x402 USDC.",
   "status": "active",
   "repository": {
     "url": "https://github.com/nguyenhuuthang1206-byte/chain-intel-x402",
